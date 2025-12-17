@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Interactivo - Diseño Digital</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.min.js"></script>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js"></script>
+</head>
+<body>
+    <!-- P5.js Canvas Container -->
+    <div id="p5-canvas-container"></div>
+
+    <!-- Content Wrapper -->
+    <div id="content-wrapper">
+        <!-- Header -->
+        <div id="header">
+            <div id="logo">DigitalStudio</div>
+            <ul id="nav-menu">
+                <li><a href="#hero-section">Inicio</a></li>
+                <li><a href="#services-section">Servicios</a></li>
+                <li><a href="#contact-section">Contacto</a></li>
+            </ul>
+        </div>
+
+        <!-- Hero Section -->
+        <div id="hero-section">
+            <h1 id="hero-title">Creatividad Digital</h1>
+            <p id="hero-subtitle">Diseño interactivo que cobra vida</p>
+            <button id="cta-button">Explorar Proyectos</button>
+        </div>
+
+        <!-- Services Section -->
+        <div id="services-section">
+            <h2 id="services-title">Nuestros Servicios</h2>
+            <div id="services-grid">
+                <div class="service-card">
+                    <h3>Diseño Web</h3>
+                    <p>Creamos experiencias web únicas y memorables que conectan con tu audiencia.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Animaciones</h3>
+                    <p>Damos vida a tus ideas con animaciones fluidas e interactivas.</p>
+                </div>
+                <div class="service-card">
+                    <h3>UX/UI Design</h3>
+                    <p>Interfaces intuitivas centradas en la experiencia del usuario.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Branding</h3>
+                    <p>Construimos identidades visuales coherentes y potentes.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div id="contact-section">
+            <h2 id="contact-title">Contacta con Nosotros</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" id="submit-button">Enviar Mensaje</button>
+            </form>
+        </div>
+
+        <!-- Footer -->
+        <div id="footer">
+            <p>&copy; 2024 DigitalStudio. Todos los derechos reservados.</p>
+            <p style="margin-top: 1rem; opacity: 0.7; font-size: 0.9rem;">
+                Código P5.js inspirado en ejemplos de OpenProcessing.org - Modificado con sistema de partículas mejorado y efectos de color dinámicos
+            </p>
+        </div>
+    </div>
+
+   
+</body>
+</html>
